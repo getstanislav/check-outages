@@ -119,16 +119,6 @@ def check_once():
 
 
 def main():
-    log.info("Бот запущен, интервал проверки %s сек", CHECK_INTERVAL)
-    while True:
-        try:
-            check_once()
-        except Exception:
-            log.exception("Ошибка при проверке")
-        time.sleep(CHECK_INTERVAL)
-
-
-def main():
     check_once()
 
 
