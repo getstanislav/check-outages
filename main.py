@@ -13,7 +13,7 @@ try:
 except ImportError:
     pass
 
-URL = "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/refs/heads/main/data/odesa.json"
+URL = "https://raw.githubusercontent.com/uapowerguardkit/outage-data-ua/refs/heads/main/data/odesa.json"
 GROUP = "GPV4.1"
 GROUP_NAME = "4.1"
 
